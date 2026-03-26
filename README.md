@@ -40,6 +40,7 @@ git clone https://www.github.com/fpucore/dobblocker
 cd dobblocker
 cargo build --release
 sudo ./target/release/dobblocker
+```
 
 ## Run the pre-built binary
 
@@ -47,3 +48,4 @@ sudo ./target/release/dobblocker
 git clone https://www.github.com/fpucore/dobblocker
 cd dobblocker
 sudo ./dobblocker
+```
